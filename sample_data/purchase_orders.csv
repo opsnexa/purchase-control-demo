@@ -1,0 +1,59 @@
+po_no,po_date,supplier_gstin,supplier,item_code,item,qty,rate
+PO-1101,2026-11-01,06DEMOK0001A1Z0,Kaveri Tools (demo),FAS-M8,Hex bolt M8 x 40,40,4.20
+PO-1101,2026-11-01,06DEMOK0001A1Z0,Kaveri Tools (demo),PKG-BOX,Corrugated box 5-ply,120,38.00
+PO-1102,2026-11-02,06DEMOS0002B1Z0,Shivalik Fasteners (demo),RUB-ORG,O-ring 40 mm,180,6.50
+PO-1103,2026-11-03,03DEMOR0003C1Z0,Sutlej Rubber Works (demo),ELC-CBL,Copper cable 2.5 sq mm (m),140,29.00
+PO-1104,2026-11-04,08DEMOA0004D1Z0,Aravali Packaging (demo),TLS-DRL,HSS drill bit 8 mm,100,96.00
+PO-1105,2026-11-05,07DEMOY0005E1Z0,Yamuna Steel Traders (demo),BRG-6204,Ball bearing 6204,60,142.00
+PO-1106,2026-11-06,09DEMOD0006F1Z0,Doab Electricals (demo),STL-ROD,MS round bar 12 mm (kg),200,61.50
+PO-1106,2026-11-06,09DEMOD0006F1Z0,Doab Electricals (demo),TLS-DRL,HSS drill bit 8 mm,100,96.00
+PO-1107,2026-11-07,23DEMOM0007G1Z0,Malwa Chemicals (demo),PKG-TAP,BOPP tape roll,160,42.00
+PO-1108,2026-11-08,05DEMOT0008H1Z0,Terai Bearings (demo),FAS-M10,Hex bolt M10 x 50,120,7.80
+PO-1109,2026-11-09,06DEMOK0001A1Z0,Kaveri Tools (demo),PKG-BOX,Corrugated box 5-ply,80,38.00
+PO-1110,2026-11-10,06DEMOS0002B1Z0,Shivalik Fasteners (demo),CHM-LUB,Cutting oil (litre),40,185.00
+PO-1111,2026-11-11,03DEMOR0003C1Z0,Sutlej Rubber Works (demo),FAS-M8,Hex bolt M8 x 40,180,4.20
+PO-1111,2026-11-11,03DEMOR0003C1Z0,Sutlej Rubber Works (demo),PKG-BOX,Corrugated box 5-ply,80,38.00
+PO-1112,2026-11-12,08DEMOA0004D1Z0,Aravali Packaging (demo),RUB-ORG,O-ring 40 mm,140,6.50
+PO-1113,2026-11-13,07DEMOY0005E1Z0,Yamuna Steel Traders (demo),ELC-CBL,Copper cable 2.5 sq mm (m),100,29.00
+PO-1114,2026-11-14,09DEMOD0006F1Z0,Doab Electricals (demo),TLS-DRL,HSS drill bit 8 mm,60,96.00
+PO-1115,2026-11-15,23DEMOM0007G1Z0,Malwa Chemicals (demo),BRG-6204,Ball bearing 6204,180,142.00
+PO-1116,2026-11-16,05DEMOT0008H1Z0,Terai Bearings (demo),STL-ROD,MS round bar 12 mm (kg),160,61.50
+PO-1116,2026-11-16,05DEMOT0008H1Z0,Terai Bearings (demo),TLS-DRL,HSS drill bit 8 mm,60,96.00
+PO-1117,2026-11-17,06DEMOK0001A1Z0,Kaveri Tools (demo),PKG-TAP,BOPP tape roll,120,42.00
+PO-1118,2026-11-18,06DEMOS0002B1Z0,Shivalik Fasteners (demo),FAS-M10,Hex bolt M10 x 50,80,7.80
+PO-1119,2026-11-01,03DEMOR0003C1Z0,Sutlej Rubber Works (demo),PKG-BOX,Corrugated box 5-ply,40,38.00
+PO-1120,2026-11-02,08DEMOA0004D1Z0,Aravali Packaging (demo),CHM-LUB,Cutting oil (litre),180,185.00
+PO-1121,2026-11-03,07DEMOY0005E1Z0,Yamuna Steel Traders (demo),FAS-M8,Hex bolt M8 x 40,140,4.20
+PO-1121,2026-11-03,07DEMOY0005E1Z0,Yamuna Steel Traders (demo),PKG-BOX,Corrugated box 5-ply,40,38.00
+PO-1122,2026-11-04,09DEMOD0006F1Z0,Doab Electricals (demo),RUB-ORG,O-ring 40 mm,100,6.50
+PO-1123,2026-11-05,23DEMOM0007G1Z0,Malwa Chemicals (demo),ELC-CBL,Copper cable 2.5 sq mm (m),60,29.00
+PO-1124,2026-11-06,05DEMOT0008H1Z0,Terai Bearings (demo),TLS-DRL,HSS drill bit 8 mm,200,96.00
+PO-1125,2026-11-07,06DEMOK0001A1Z0,Kaveri Tools (demo),BRG-6204,Ball bearing 6204,160,142.00
+PO-1126,2026-11-08,06DEMOS0002B1Z0,Shivalik Fasteners (demo),STL-ROD,MS round bar 12 mm (kg),120,61.50
+PO-1126,2026-11-08,06DEMOS0002B1Z0,Shivalik Fasteners (demo),TLS-DRL,HSS drill bit 8 mm,200,96.00
+PO-1127,2026-11-09,03DEMOR0003C1Z0,Sutlej Rubber Works (demo),PKG-TAP,BOPP tape roll,80,42.00
+PO-1128,2026-11-10,08DEMOA0004D1Z0,Aravali Packaging (demo),FAS-M10,Hex bolt M10 x 50,40,7.80
+PO-1129,2026-11-11,07DEMOY0005E1Z0,Yamuna Steel Traders (demo),PKG-BOX,Corrugated box 5-ply,180,38.00
+PO-1130,2026-11-12,09DEMOD0006F1Z0,Doab Electricals (demo),CHM-LUB,Cutting oil (litre),140,185.00
+PO-1131,2026-11-13,23DEMOM0007G1Z0,Malwa Chemicals (demo),FAS-M8,Hex bolt M8 x 40,100,4.20
+PO-1131,2026-11-13,23DEMOM0007G1Z0,Malwa Chemicals (demo),PKG-BOX,Corrugated box 5-ply,180,38.00
+PO-1132,2026-11-14,05DEMOT0008H1Z0,Terai Bearings (demo),RUB-ORG,O-ring 40 mm,60,6.50
+PO-1133,2026-11-15,06DEMOK0001A1Z0,Kaveri Tools (demo),ELC-CBL,Copper cable 2.5 sq mm (m),200,29.00
+PO-1134,2026-11-16,06DEMOS0002B1Z0,Shivalik Fasteners (demo),TLS-DRL,HSS drill bit 8 mm,160,96.00
+PO-1135,2026-11-17,03DEMOR0003C1Z0,Sutlej Rubber Works (demo),BRG-6204,Ball bearing 6204,120,142.00
+PO-1136,2026-11-18,08DEMOA0004D1Z0,Aravali Packaging (demo),STL-ROD,MS round bar 12 mm (kg),80,61.50
+PO-1136,2026-11-18,08DEMOA0004D1Z0,Aravali Packaging (demo),TLS-DRL,HSS drill bit 8 mm,160,96.00
+PO-1137,2026-11-01,07DEMOY0005E1Z0,Yamuna Steel Traders (demo),PKG-TAP,BOPP tape roll,40,42.00
+PO-1138,2026-11-02,09DEMOD0006F1Z0,Doab Electricals (demo),FAS-M10,Hex bolt M10 x 50,180,7.80
+PO-1139,2026-11-03,23DEMOM0007G1Z0,Malwa Chemicals (demo),PKG-BOX,Corrugated box 5-ply,140,38.00
+PO-1140,2026-11-04,05DEMOT0008H1Z0,Terai Bearings (demo),CHM-LUB,Cutting oil (litre),100,185.00
+PO-1141,2026-11-05,06DEMOK0001A1Z0,Kaveri Tools (demo),FAS-M8,Hex bolt M8 x 40,60,4.20
+PO-1141,2026-11-05,06DEMOK0001A1Z0,Kaveri Tools (demo),PKG-BOX,Corrugated box 5-ply,140,38.00
+PO-1142,2026-11-06,06DEMOS0002B1Z0,Shivalik Fasteners (demo),RUB-ORG,O-ring 40 mm,200,6.50
+PO-1143,2026-11-07,03DEMOR0003C1Z0,Sutlej Rubber Works (demo),ELC-CBL,Copper cable 2.5 sq mm (m),160,29.00
+PO-1144,2026-11-08,08DEMOA0004D1Z0,Aravali Packaging (demo),TLS-DRL,HSS drill bit 8 mm,120,96.00
+PO-1145,2026-11-09,07DEMOY0005E1Z0,Yamuna Steel Traders (demo),BRG-6204,Ball bearing 6204,80,142.00
+PO-1146,2026-11-10,09DEMOD0006F1Z0,Doab Electricals (demo),STL-ROD,MS round bar 12 mm (kg),40,61.50
+PO-1146,2026-11-10,09DEMOD0006F1Z0,Doab Electricals (demo),TLS-DRL,HSS drill bit 8 mm,120,96.00
+PO-1147,2026-11-11,23DEMOM0007G1Z0,Malwa Chemicals (demo),PKG-TAP,BOPP tape roll,180,42.00
+PO-1148,2026-11-12,05DEMOT0008H1Z0,Terai Bearings (demo),FAS-M10,Hex bolt M10 x 50,140,7.80

@@ -1,0 +1,23 @@
+bill_no,supplier,reason
+AP/0121,Aravali Packaging (demo),Billed above the order rate
+DE/0127,Doab Electricals (demo),Billed more than received
+MC/0130,Malwa Chemicals (demo),Bill entered twice
+TB/0133,Terai Bearings (demo),Not in GSTR-2B
+KT/0136,Kaveri Tools (demo),"Billed, nothing received yet"
+AP/0145,Aravali Packaging (demo),Billed above the order rate
+MC/0154,Malwa Chemicals (demo),Billed more than ordered
+TB/0157,Terai Bearings (demo),Not in GSTR-2B
+KT/0160,Kaveri Tools (demo),Bill arithmetic does not add up
+AP/0169,Aravali Packaging (demo),Billed more than received
+MC/0178,Malwa Chemicals (demo),No purchase order quoted
+TB/0181,Terai Bearings (demo),Not in GSTR-2B
+KT/0184,Kaveri Tools (demo),Bill entered twice
+AP/0193,Aravali Packaging (demo),Billed above the order rate
+MC/0202,Malwa Chemicals (demo),Item not on the purchase order
+TB/0205,Terai Bearings (demo),Not in GSTR-2B
+SF/0211,Shivalik Fasteners (demo),Not in GSTR-2B
+YS/0220,Yamuna Steel Traders (demo),Value differs from GSTR-2B
+TB/0229,Terai Bearings (demo),Not in GSTR-2B
+SF/0235,Shivalik Fasteners (demo),Value differs from GSTR-2B
+TB/0253,Terai Bearings (demo),Not in GSTR-2B
+SR/0990,Sutlej Rubber Works (demo),In GSTR-2B but not in the books
